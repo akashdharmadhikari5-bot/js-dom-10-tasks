@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 10</title>
+  </head>
+  <body class="bg-light">
+    <main class="container py-4">
+      <h1 class="h4 mb-3">Student Result Dashboard</h1>
+      <h2 class="h6 text-muted mb-2">Student Result</h2>
+
+      <table id="marksTable" class="table table-bordered w-auto bg-white">
+        <thead>
+          <tr>
+            <th>Student</th>
+            <th>Marks</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="student-name">Rahul</td>
+            <td class="student-marks">85</td>
+          </tr>
+          <tr>
+            <td class="student-name">Priya</td>
+            <td class="student-marks">92</td>
+          </tr>
+          <tr>
+            <td class="student-name">Amit</td>
+            <td class="student-marks">68</td>
+          </tr>
+          <tr>
+            <td class="student-name">Sneha</td>
+            <td class="student-marks">78</td>
+          </tr>
+          <tr>
+            <td class="student-name">Neha</td>
+            <td class="student-marks">95</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div id="resultDashboard" class="mt-3 d-none">
+        <h3 id="dashboardHeading" class="h5">Result Summary</h3>
+        <ul id="dashboardSummary" class="mb-3"></ul>
+      </div>
+
+      <button
+        id="btnTask10"
+        type="button"
+        class="btn btn-outline-secondary btn-sm"
+      >
+        Show Results
+      </button>
+    </main>
+
+    <script src="task-10.js" defer></script>
+  </body>
+</html>
